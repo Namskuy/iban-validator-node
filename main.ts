@@ -1,4 +1,5 @@
 // Fastest Bulk IBAN Checksum Validator — pair-table byte loop.
+// Gate: exact output per line, invalid bytes fail the length gate.
 // Scoring: pass every hidden case, then least CPU. One read, one write.
 // Per line: fast CCdd prologue (slow path skips spaces), then the rest is
 // scanned two bytes at a time through precomputed pair tables:
